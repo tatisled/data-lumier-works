@@ -1,0 +1,10 @@
+[project]
+name = "data_lumier_spark"
+version = "0.0.1"
+
+[project.scripts]
+lumier-analyze-spark = "data_lumier_spark:test"
+
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
